@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>María Rogat · Media kit 2026</title>
+<meta name="description" content="Comunicadora de moda y asesora de imagen. Contenido editorial, eventos, masterclasses y Private Styling Day para marcas.">
+<meta property="og:title" content="María Rogat · Media kit 2026">
+<meta property="og:description" content="Contenido editorial, asesoría privada y experiencias de estilo para marcas.">
+<meta property="og:image" content="https://link.bravestudio.app/maria/marcas/mk-retrato.jpg">
+<meta name="theme-color" content="#3A0F19">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Media kit de María Rogat para marcas: lo esencial del PDF, en una página visual. */
+  :root { --papel:#FBF8F3; --crema:#F3EDE4; --linea:#E7DDD3; --vino:#4A1320; --hondo:#2A0B12; --tinta:#231816; --suave:#5A4B46; --rosa:#E9CFC6; --oro:#B08A55; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body { background:var(--papel); color:var(--tinta); font-family:Manrope, system-ui, -apple-system, sans-serif; line-height:1.55; }
+  img { display:block; max-width:100%; }
+  a { color:inherit; }
+  :focus-visible { outline:2px solid var(--oro); outline-offset:3px; border-radius:4px; }
+  .ancho { max-width:1080px; margin:0 auto; padding-left:max(20px, env(safe-area-inset-left)); padding-right:max(20px, env(safe-area-inset-right)); }
+  .eti { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--oro); }
+  h2 { font-size:clamp(28px, 5vw, 44px); font-weight:800; letter-spacing:-.035em; line-height:1.05; text-wrap:balance; }
+  h3 { font-size:19px; font-weight:800; letter-spacing:-.02em; line-height:1.2; }
+  section { padding-block:64px; }
+  .mas { font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; border-bottom:1.5px solid currentColor; padding-bottom:1px; }
+
+  /* Portada */
+  .portada { background:var(--hondo); color:var(--crema); padding-block:0; overflow:hidden; }
+  .portada .ancho { display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; min-height:min(88vh, 720px); }
+  .portada .texto { padding-block:56px; display:grid; gap:18px; }
+  .portada h1 { font-size:clamp(52px, 9vw, 96px); font-weight:800; letter-spacing:-.05em; line-height:.92; }
+  .portada .oficio { font-size:18px; font-weight:600; color:var(--rosa); }
+  .portada .lema { font-size:clamp(20px, 2.6vw, 26px); font-weight:700; letter-spacing:-.02em; line-height:1.25; max-width:26ch; }
+  .portada .bio { color:#D9C3BC; max-width:52ch; }
+  .portada .foto { align-self:end; height:100%; max-height:720px; }
+  .portada .foto img { width:100%; height:100%; object-fit:cover; object-position:50% 18%; border-radius:999px 999px 0 0; }
+  .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:6px; }
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:15px 22px; border-radius:999px; font-weight:800; font-size:15.5px; text-decoration:none; }
+  .btn.lleno { background:var(--crema); color:var(--hondo); }
+  .btn.borde { border:1.5px solid rgba(233,207,198,.45); color:var(--crema); }
+  .btn.vino { background:var(--vino); color:var(--crema); }
+
+  /* Cifras */
+  .cifras { background:var(--hondo); color:var(--crema); padding-block:0 44px; }
+  .cifras ul { list-style:none; display:grid; grid-template-columns:repeat(4, 1fr); border-top:1px solid rgba(233,207,198,.2); padding-top:26px; gap:18px; }
+  .cifras b { display:block; font-size:clamp(30px, 4.5vw, 44px); font-weight:800; letter-spacing:-.04em; color:#E7C79B; line-height:1; }
+  .cifras span { font-size:13.5px; color:#D9C3BC; }
+  .fuente { font-size:12px; color:#A9918A; margin-top:14px; }
+
+  /* Contenido */
+  .cab { display:grid; gap:12px; margin-bottom:30px; max-width:680px; }
+  .cab p { color:var(--suave); font-size:17px; }
+  .tops { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; margin-bottom:14px; }
+  .top { position:relative; display:block; aspect-ratio:9/16; border-radius:20px; overflow:hidden; background:var(--hondo); text-decoration:none; box-shadow:0 10px 26px -14px rgba(42,11,18,.5); }
+  .top img { width:100%; height:100%; object-fit:cover; transition:transform .4s ease; }
+  .top:hover img { transform:scale(1.04); }
+  .top::after { content:""; position:absolute; inset:auto 0 0; height:42%; background:linear-gradient(transparent, rgba(20,5,9,.85)); }
+  .vistas { position:absolute; top:10px; left:10px; z-index:1; display:inline-flex; align-items:center; gap:4px; background:rgba(20,5,9,.72); color:#fff; font-weight:800; font-size:15px; padding:6px 11px 6px 8px; border-radius:999px; backdrop-filter:blur(4px); }
+  .vistas svg { width:15px; height:15px; }
+  .tema { position:absolute; left:12px; right:12px; bottom:12px; z-index:1; color:#fff; font-weight:800; font-size:15px; line-height:1.2; }
+  @media (max-width: 820px) { .tops { grid-template-columns:1fr 1fr; gap:10px; } .vistas { font-size:13.5px; } .tema { font-size:13.5px; } }
+  .reels { display:grid; grid-template-columns:repeat(2, 1fr); gap:16px; }
+  .reel { background:#fff; border:1px solid var(--linea); border-radius:22px; padding:24px; display:grid; gap:12px; align-content:start; }
+  .reel .grande { font-size:42px; font-weight:800; letter-spacing:-.04em; line-height:1; color:var(--vino); }
+  .reel .que { font-size:14px; color:var(--suave); }
+  .reel dl { display:grid; grid-template-columns:1fr 1fr; gap:10px 14px; border-top:1px solid var(--linea); padding-top:12px; }
+  .reel dt { font-size:12px; color:var(--suave); }
+  .reel dd { font-size:18px; font-weight:800; }
+  .nota { font-size:12.5px; color:var(--suave); margin-top:14px; }
+
+  /* Eventos */
+  .eventos { background:var(--crema); }
+  .ev-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:36px; align-items:center; }
+  .ev-grid img { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:50% 30%; border-radius:24px; }
+  .ev-lista { display:grid; gap:0; margin-top:22px; }
+  .ev-lista article { display:grid; gap:4px; padding-block:16px; border-top:1px solid var(--linea); }
+  .ev-lista p { color:var(--suave); font-size:15px; }
+  .franja { margin-top:36px; border-radius:22px; width:100%; aspect-ratio:1200/248; object-fit:cover; }
+
+  /* Marcas */
+  .marcas-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:36px; align-items:center; }
+  .grupo { padding-block:16px; border-top:1px solid var(--linea); }
+  .grupo .eti { color:var(--suave); }
+  .grupo p { font-size:clamp(20px, 2.6vw, 26px); font-weight:800; letter-spacing:-.025em; line-height:1.25; margin-top:4px; }
+  .grupo p.eti { font-size:12px; font-weight:700; letter-spacing:.16em; line-height:1.4; margin-top:0; }
+  .grupo small { display:block; color:var(--suave); font-size:14px; margin-top:2px; }
+  .marcas-grid img { width:100%; aspect-ratio:3/4; object-fit:cover; object-position:50% 25%; border-radius:999px 999px 24px 24px; }
+
+  /* Audiencia */
+  .audiencia { background:var(--hondo); color:var(--crema); }
+  .audiencia .cab p { color:#D9C3BC; }
+  .barras { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+  .barras h3 { font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:#E7C79B; margin-bottom:12px; }
+  .barra { display:grid; grid-template-columns:96px 1fr 46px; align-items:center; gap:12px; padding-block:7px; font-size:15px; }
+  .barra i { display:block; height:8px; border-radius:99px; background:rgba(233,207,198,.16); overflow:hidden; }
+  .barra i::after { content:""; display:block; height:100%; width:var(--v); background:#E7C79B; border-radius:99px; }
+  .barra b { text-align:right; font-weight:700; }
+
+  /* Formatos */
+  .formatos-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:16px; }
+  .formato { background:#fff; border:1px solid var(--linea); border-radius:22px; padding:26px; display:grid; gap:10px; align-content:start; }
+  .formato .num { font-size:13px; font-weight:800; color:var(--oro); letter-spacing:.1em; }
+  .formato p { color:var(--suave); }
+
+  /* Contacto */
+  .contacto { background:var(--vino); color:var(--crema); }
+  .contacto .ancho { display:grid; grid-template-columns:1.2fr .8fr; gap:36px; align-items:center; }
+  .contacto h2 { max-width:18ch; }
+  .contacto p { color:#E9CFC6; font-size:17px; margin-top:14px; max-width:46ch; }
+  .datos-c { display:grid; gap:10px; }
+  .datos-c a, .datos-c span { display:flex; justify-content:space-between; gap:12px; padding:16px 20px; border-radius:16px; background:rgba(255,255,255,.08); text-decoration:none; font-weight:700; }
+  .datos-c em { font-style:normal; font-weight:500; color:#D9C3BC; }
+  .pie { text-align:center; font-size:13px; color:var(--suave); padding-block:28px; }
+
+  @media (max-width: 820px) {
+    section { padding-block:48px; }
+    .portada .ancho { grid-template-columns:1fr; gap:0; min-height:0; }
+    .portada .foto { order:-1; height:auto; margin:24px auto 0; width:min(78vw, 360px); }
+    .portada .foto img { aspect-ratio:4/5; height:auto; border-radius:999px 999px 20px 20px; }
+    .portada .texto { padding-block:28px 36px; text-align:center; justify-items:center; }
+    .ctas { justify-content:center; }
+    .cifras ul { grid-template-columns:1fr 1fr; }
+    .reels, .formatos-grid { grid-template-columns:1fr; }
+    .ev-grid, .marcas-grid, .contacto .ancho, .barras { grid-template-columns:1fr; gap:26px; }
+    .ev-grid img { aspect-ratio:4/4.4; }
+    .marcas-grid img { max-width:360px; margin:0 auto; }
+  }
+</style>
+</head>
+<body>
+
+<section class="portada">
+  <div class="ancho">
+    <div class="texto">
+      <p class="eti">Media kit · 2026</p>
+      <h1>María<br>Rogat</h1>
+      <p class="oficio">Comunicadora de moda y asesora de imagen</p>
+      <p class="lema">Tu imagen es tu identidad. Yo te enseño a hacerla visible.</p>
+      <p class="bio">Analizo colecciones, tendencias y referentes para mostrar cómo una imagen comunica y se transforma. Llevo más de 10 años asesorando a clientas premium por toda España. De esa experiencia nació The Feminine Code®, mi método.</p>
+      <div class="ctas">
+        <a class="btn lleno" href="https://wa.me/34664434086?text=Hola%20Mar%C3%ADa%2C%20te%20escribo%20de%20parte%20de%20una%20marca%20para%20una%20colaboraci%C3%B3n" target="_blank" rel="noopener">Pide una propuesta</a>
+        <a class="btn borde" href="#formatos">Ver formatos</a>
+      </div>
+    </div>
+    <div class="foto"><img src="https://link.bravestudio.app/maria/marcas/mk-retrato.jpg" alt="María Rogat con blusa de seda color marfil" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="cifras" aria-label="Cifras de Instagram">
+  <div class="ancho">
+    <ul>
+      <li><b>36,8 mil</b><span>seguidoras en Instagram</span></li>
+      <li><b>82 %</b><span>de la audiencia son mujeres</span></li>
+      <li><b>87 %</b><span>tiene entre 25 y 54 años</span></li>
+      <li><b>5.639</b><span>reproducciones por reel orgánico (mediana)</span></li>
+    </ul>
+    <p class="fuente">Fuente: Instagram Insights. Seguidoras a 7 de diciembre de 2026; resto de cifras, noviembre 2026. Contenido orgánico, sin inversión publicitaria.</p>
+  </div>
+</section>
+
+<section aria-labelledby="t-cont">
+  <div class="ancho">
+    <div class="cab">
+      <p class="eti">Trabajo seleccionado</p>
+      <h2 id="t-cont">Mis reels más vistos</h2>
+      <p>Análisis de imagen de celebrities y claves de estilo, siempre hablando a cámara: qué comunican los looks y por qué funcionan.</p>
+    </div>
+    <div class="tops">
+        <a class="top" href="https://www.instagram.com/reel/Db6Yo3xjzTn/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-Db6Yo3xjzTn.jpg" alt="María hablando a cámara en su reel sobre Hailey Bieber" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>468 mil</span><span class="tema">Hailey Bieber</span></a>
+        <a class="top" href="https://www.instagram.com/reel/DYckP9_ChzM/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-DYckP9_ChzM.jpg" alt="María hablando a cámara en su reel sobre Detalles que elevan un look" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>148 mil</span><span class="tema">Detalles que elevan un look</span></a>
+        <a class="top" href="https://www.instagram.com/reel/DZS06lejO5Q/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-DZS06lejO5Q.jpg" alt="María hablando a cámara en su reel sobre Euphoria" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>138 mil</span><span class="tema">Euphoria</span></a>
+        <a class="top" href="https://www.instagram.com/reel/DVEWFR8Ea9m/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-DVEWFR8Ea9m.jpg" alt="María hablando a cámara en su reel sobre Escote y collar" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>133 mil</span><span class="tema">Escote y collar</span></a>
+        <a class="top" href="https://www.instagram.com/reel/DbjA4KAiYZv/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-DbjA4KAiYZv.jpg" alt="María hablando a cámara en su reel sobre Zendaya" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>124 mil</span><span class="tema">Zendaya</span></a>
+        <a class="top" href="https://www.instagram.com/reel/DUqmTyADkyE/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-DUqmTyADkyE.jpg" alt="María hablando a cámara en su reel sobre El calzado comunica" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>109 mil</span><span class="tema">El calzado comunica</span></a>
+        <a class="top" href="https://www.instagram.com/reel/DgVi0gCB6-G/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-DgVi0gCB6-G.jpg" alt="María hablando a cámara en su reel sobre Jennifer Lopez" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>75,6 mil</span><span class="tema">Jennifer Lopez</span></a>
+        <a class="top" href="https://www.instagram.com/reel/DgDhMhLBly9/" target="_blank" rel="noopener"><img src="https://link.bravestudio.app/maria/marcas/r-DgDhMhLBly9.jpg" alt="María hablando a cámara en su reel sobre Penélope Cruz" loading="lazy"><span class="vistas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>69,3 mil</span><span class="tema">Penélope Cruz</span></a>
+    </div>
+    <p class="nota" style="margin-bottom:34px">Reproducciones que muestra Instagram en el perfil @ma.rogat a 30 de noviembre de 2026.</p>
+    <p class="eti" style="margin-bottom:14px">Lo que dicen los datos</p>
+    <div class="reels">
+      <article class="reel">
+        <p class="eti">Análisis · Jennifer Lopez</p>
+        <p class="grande">57.199</p>
+        <p class="que">reproducciones en menos de 24 horas</p>
+        <dl><div><dt>Guardados</dt><dd>671</dd></div><div><dt>Compartidos</dt><dd>239</dd></div></dl>
+        <a class="mas" href="https://www.instagram.com/reel/DgVi0gCB6-G/" target="_blank" rel="noopener">Ver reel</a>
+      </article>
+      <article class="reel">
+        <p class="eti">Análisis · Penélope Cruz</p>
+        <p class="grande">46.899</p>
+        <p class="que">reproducciones en menos de 24 horas</p>
+        <dl><div><dt>No la seguían</dt><dd>93 %</dd></div><div><dt>En España</dt><dd>75 %</dd></div></dl>
+        <a class="mas" href="https://www.instagram.com/reel/DgDhMhLBly9/" target="_blank" rel="noopener">Ver reel</a>
+      </article>
+      <article class="reel">
+        <p class="eti">Contenido de marca · Miss Elastic</p>
+        <p class="grande">5.245</p>
+        <p class="que">reproducciones de un reel en colaboración, por encima de mi reel típico, con 29 s de visualización media.</p>
+        <dl><div><dt>No me seguían</dt><dd>73 %</dd></div><div><dt>Entre 35 y 64 años</dt><dd>56 %</dd></div></dl>
+        <a class="mas" href="https://www.instagram.com/reel/DgdVJeLIF75/" target="_blank" rel="noopener">Ver reel</a>
+      </article>
+      <article class="reel">
+        <p class="eti">Contenido de marca · Bibencia</p>
+        <p class="grande">11.095</p>
+        <p class="que">reproducciones. La firma me invitó a su desfile y me vistió: defiendo destacar sin vestir todas igual.</p>
+        <dl><div><dt>Comentarios</dt><dd>59</dd></div><div><dt>Guardados</dt><dd>79</dd></div></dl>
+        <a class="mas" href="https://www.instagram.com/reel/Dezhq15j2Cx/" target="_blank" rel="noopener">Ver reel</a>
+      </article>
+    </div>
+    <p class="nota">Jennifer Lopez, publicado el 29-nov-2026 (cifras unas 14 h después). Penélope Cruz, publicado el 22-nov-2026 (cifras al día siguiente). Miss Elastic, publicado el 2-dic-2026 (cifras a 7-dic). Bibencia: 59 comentarios, el máximo de la cuenta.</p>
+  </div>
+</section>
+
+<section class="eventos" aria-labelledby="t-ev">
+  <div class="ancho">
+    <div class="ev-grid">
+      <img src="https://link.bravestudio.app/maria/marcas/mk-masterclass.jpg" alt="María dando una masterclass ante una pantalla que dice «Viste tu mejor versión»" loading="lazy">
+      <div>
+        <p class="eti">Eventos y masterclasses</p>
+        <h2 id="t-ev">Saber qué quieres transmitir lo cambia todo</h2>
+        <div class="ev-lista">
+          <article><h3>Luxury Circle</h3><p>Masterclass sobre el poder de la imagen en un evento privado · Barcelona, mayo 2026 · <a class="mas" href="https://www.instagram.com/reel/DY4363eDCxs/" target="_blank" rel="noopener">Ver ambiente</a></p></article>
+          <article><h3>Restaurante Gala</h3><p>Grupo Isabellas · octubre 2025 · convocada desde mis redes: 30 plazas completas · <a class="mas" href="https://www.instagram.com/reel/DQHjIDAiMeB/" target="_blank" rel="noopener">Ver reel</a></p></article>
+          <article><h3>Mineraloite</h3><p>Asesoría de joyas a las invitadas del evento · febrero 2026 · <a class="mas" href="https://www.instagram.com/reel/DUYk604DFbO/" target="_blank" rel="noopener">Ver reel</a></p></article>
+        </div>
+      </div>
+    </div>
+    <img class="franja" src="https://link.bravestudio.app/maria/marcas/mk-evento.jpg" alt="Sala llena durante una masterclass de María" loading="lazy">
+  </div>
+</section>
+
+<section aria-labelledby="t-con">
+  <div class="ancho marcas-grid">
+    <div>
+      <p class="eti">Trayectoria</p>
+      <h2 id="t-con" style="margin-bottom:22px">Han confiado en mí</h2>
+      <div class="grupo"><p class="eti">Contenido de marca 2026</p><p>Bibencia · Miss Elastic · Trent · Roc Skincare</p><small>Miss Elastic: reel en colaboración con 5.245 reproducciones, por encima de mi reel típico.</small></div>
+      <div class="grupo"><p class="eti">Eventos y masterclasses</p><p>Luxury Circle · Restaurante Gala · Mineraloite</p></div>
+      <div class="grupo"><p class="eti">Retail</p><p>La Roca Village</p><small>Relación profesional de personal shopping.</small></div>
+    </div>
+    <img src="https://link.bravestudio.app/maria/marcas/mk-puerto.jpg" alt="María en un puerto con camisa blanca y corsé" loading="lazy">
+  </div>
+</section>
+
+<section class="audiencia" aria-labelledby="t-aud">
+  <div class="ancho">
+    <div class="cab">
+      <p class="eti">Audiencia</p>
+      <h2 id="t-aud">En España y Latinoamérica</h2>
+      <p>Principales ciudades: Santiago, Madrid, Lima, Ciudad de México y Barcelona.</p>
+    </div>
+    <div class="barras">
+      <div>
+        <h3>País</h3>
+        <div class="barra"><span>España</span><i style="--v:100%"></i><b>42 %</b></div>
+        <div class="barra"><span>México</span><i style="--v:43%"></i><b>18 %</b></div>
+        <div class="barra"><span>Chile</span><i style="--v:29%"></i><b>12 %</b></div>
+        <div class="barra"><span>Argentina</span><i style="--v:26%"></i><b>11 %</b></div>
+        <div class="barra"><span>Colombia</span><i style="--v:21%"></i><b>9 %</b></div>
+      </div>
+      <div>
+        <h3>Edad</h3>
+        <div class="barra"><span>25–34</span><i style="--v:57%"></i><b>20 %</b></div>
+        <div class="barra"><span>35–44</span><i style="--v:100%"></i><b>35 %</b></div>
+        <div class="barra"><span>45–54</span><i style="--v:91%"></i><b>32 %</b></div>
+        <div class="barra"><span>55+</span><i style="--v:29%"></i><b>10 %</b></div>
+      </div>
+    </div>
+    <p class="fuente">Fuente: Instagram Insights, noviembre 2026.</p>
+  </div>
+</section>
+
+<section id="formatos" aria-labelledby="t-for">
+  <div class="ancho">
+    <div class="cab">
+      <p class="eti">Colaboraciones</p>
+      <h2 id="t-for">Formatos para marcas y agencias</h2>
+      <p>Presupuesto según formatos, calendario y derechos de uso, detallado en la propuesta.</p>
+    </div>
+    <div class="formatos-grid">
+      <article class="formato"><span class="num">01</span><h3>Campañas de contenido</h3><p>En mi perfil, en tus canales o en tu espacio. En mi vida: contenido natural integrado en mi día a día. Con autoridad: contenido editorial en el que explico tu colección con mirada de asesora de imagen. Por temporada, de 2 a 3 publicaciones en 8 a 12 semanas, con informe de resultados.</p></article>
+      <article class="formato"><span class="num">02</span><h3>Desfiles y eventos</h3><p>Asisto a desfiles, presentaciones y lanzamientos y creo contenido con mirada profesional de asesora de imagen: qué se lleva, cómo se combina y por qué funciona.</p></article>
+      <article class="formato"><span class="num">03</span><h3>Eventos y masterclasses para marcas</h3><p>Diseño contigo un evento o masterclass premium y lo presento como anfitriona: hablo de la colección, guío a las invitadas y acompaño su decisión de compra.</p></article>
+      <article class="formato"><span class="num">04</span><h3>Private Styling Day en boutique</h3><p>Una jornada de 4 a 6 citas de una hora en las que cada clienta descubre qué piezas de tu colección encajan con ella: color, silueta y selección de prendas.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" aria-labelledby="t-cto">
+  <div class="ancho">
+    <div>
+      <p class="eti" style="color:#E7C79B">Por qué conmigo</p>
+      <h2 id="t-cto">Cuéntame qué colección o lanzamiento tienes entre manos</h2>
+      <p>Una audiencia premium y femenina, contenido que llega a quien aún no me sigue y eventos que llenan salas. Te envío una propuesta en 48 horas.</p>
+    </div>
+    <div class="datos-c">
+      <a href="https://wa.me/34664434086?text=Hola%20Mar%C3%ADa%2C%20te%20escribo%20de%20parte%20de%20una%20marca%20para%20una%20colaboraci%C3%B3n" target="_blank" rel="noopener">WhatsApp <em>+34 664 434 086</em></a>
+      <a href="mailto:maria.rogatt@gmail.com?subject=Propuesta%20de%20colaboraci%C3%B3n">Email <em>maria.rogatt@gmail.com</em></a>
+      <a href="https://www.instagram.com/ma.rogat/" target="_blank" rel="noopener">Instagram <em>@ma.rogat</em></a>
+      <span>Disponible <em>en toda España</em></span>
+    </div>
+  </div>
+</section>
+
+<p class="pie">María Rogat · Media kit 2026 · <a href="/">Volver a todos los enlaces</a></p>
+</body>
+</html>
